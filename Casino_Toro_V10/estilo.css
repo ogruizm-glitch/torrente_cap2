@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#100403;color:#ffe0a0;font: bold 16px system-ui;display:grid;place-items:center;min-height:100dvh;padding-bottom:0}#stage{position:relative;width:min(100vw,177.778dvh);aspect-ratio:16/9;background:#210806;overflow:hidden}#bg,video,iframe{position:absolute;width:100%;height:100%;inset:0;border:0;object-fit:contain}button{cursor:pointer;color:#ffe5a0;background:linear-gradient(#6c220c,#240604);border:2px solid #e8ad42;border-radius:8px;font:inherit;padding:.45em}.hot{position:absolute;background:transparent;border:0;color:transparent}.hot:focus-visible{outline:3px solid white}.overlay{position:absolute;z-index:3;font-size:clamp(10px,2vw,24px)}#stage.game{width:100vw;height:100dvh;aspect-ratio:auto}#stage.game iframe{height:100%}#stage.game{overflow:hidden}#stage.game .overlay{z-index:10;min-height:32px;touch-action:manipulation}.hot{touch-action:manipulation;z-index:6;-webkit-tap-highlight-color:transparent;padding:0}.overlay{touch-action:manipulation}#bg{pointer-events:none}#stage.game #bg{display:none}
+/* V24: same transparent-cutout shortcut on the casino's desktop. */
+.desktop-onlyfran{left:14%;top:3%;width:11%;height:17%;background:transparent;color:white;border:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2%;font:normal clamp(8px,1.3vw,16px) Arial;text-shadow:1px 1px 2px black}
+.desktop-onlyfran img{height:75%;max-width:90%;object-fit:contain;clip-path:inset(5.8% 4.5% 5% round 23%)}
+
+/* V26 — discreet, legible prompts within the three thumbnail images. */
+.gallery-thumb span{position:absolute;left:50%;top:59%;transform:translate(-50%,-50%);white-space:nowrap;padding:.2em .4em;border-radius:4px;background:rgba(0,0,0,.54);color:rgba(255,255,255,.82);font:bold clamp(7px,1.25vw,14px) Arial,sans-serif;pointer-events:none;text-shadow:0 1px 2px #000}
+.gallery-thumb:hover span,.gallery-thumb:focus-visible span{background:rgba(0,0,0,.8);color:white}
+.gallery-bonus-button{z-index:8;background:rgba(16,24,32,.78);color:#fff;border:1px solid #60cfff;border-radius:6px;padding:.2em .45em;font:bold clamp(8px,1.4vw,16px) Arial,sans-serif;text-shadow:0 1px 2px #000;white-space:normal;line-height:1.05}
+.gallery-bonus-button:hover,.gallery-bonus-button:focus-visible{background:rgba(0,124,186,.94)}
+.gallery-video-skip{z-index:12;font-size:clamp(9px,1.6vw,18px);padding:.25em}
+
+#stage .casino-video-skip,#stage .gallery-video-skip{
+ left:auto!important;right:1%;top:2%;width:auto!important;height:auto!important;
+ white-space:nowrap;line-height:1.15;padding:.32em .62em;z-index:15
+}
+#stage .casino-video-skip{font-size:clamp(17.5px,3.5vw,42px)}
+#stage .gallery-video-skip{font-size:clamp(15.75px,2.8vw,31.5px)}
+#stage.game>.overlay{padding:0;min-height:0;font-size:min(2vw,4vh)}
